@@ -1,0 +1,43 @@
+﻿global using AutoMapper;
+global using FluentValidation;
+global using FluentValidation.AspNetCore;
+global using OneOf;
+global using Serilog;
+global using Hangfire;
+
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.AspNetCore.Mvc;
+global using Microsoft.EntityFrameworkCore.Metadata.Builders;
+global using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+global using Microsoft.AspNetCore.Identity;
+global using System.IdentityModel.Tokens.Jwt;
+global using Microsoft.IdentityModel.Tokens;
+global using Microsoft.Extensions.Options;
+global using Microsoft.AspNetCore.Authentication.JwtBearer;
+global using Microsoft.AspNetCore.Authorization;
+global using Microsoft.AspNetCore.Diagnostics;
+global using Microsoft.AspNetCore.Diagnostics.HealthChecks;
+global using Microsoft.Extensions.FileProviders;
+
+global using System.Security.Claims;
+global using System.Reflection;
+global using System.Text;
+
+global using SurveyBasketApi.Models;
+global using SurveyBasketApi.Data;
+global using SurveyBasketApi.Services.Repository;
+global using SurveyBasketApi.Services.ImplementRepository;
+global using SurveyBasketApi.Contract.Polls;
+global using SurveyBasketApi.Contract.Authentication;
+global using SurveyBasketApi.Authentication;
+global using SurveyBasketApi.Abstractions;
+global using SurveyBasketApi.Abstractions.Errors;
+global using SurveyBasketApi.Contract.AnswerDTO;
+global using SurveyBasketApi.Contract.QuestionsDTO;
+global using SurveyBasketApi.Contract.VoteAnswerDTO;
+global using SurveyBasketApi.Contract.VoteDTO;
+global using SurveyBasketApi.Contract.AuthenticationDTO;
+global using SurveyBasketApi.Contract.UserProfileDTO;
+global using SurveyBasketApi.Abstractions.Consts;
+global using SurveyBasketApi.Authentication.Filter;
+global using SurveyBasketApi.Helpers;
