@@ -63,17 +63,18 @@
 
 SurveyBasketApi/
 │
-├─ Controllers/ # API controllers  
-├─ Data/ # EF Core DbContext and entity configurations  
-├─ Models/ # Domain models  
-├─ Services/ # Service layer (Repositories & Implementations)  
-├─ Contract/ # DTOs & request/response contracts  
-├─ Authentication/ # JWT & Identity related classes  
-├─ Helpers/ # Helper classes  
-├─ Health/ # Custom health checks  
-├─ Templates/ # Email or file templates  
-├─ Program.cs # Application entry point  
-└─ DependancyInjection.cs # DI and service configuration
+├─ **Controllers/**           # Contains all API controllers (Polls, Questions, Votes, Users, etc.)  
+├─ **Data/**                  # Entity Framework Core DbContext and entity configurations  
+├─ **Models/**                # Domain models (Entities)  
+├─ **Services/**              # Service layer including repositories & implementations  
+├─ **Contract/**              # DTOs, request and response contracts for API communication  
+├─ **Authentication/**        # JWT, Identity, and authorization related classes  
+├─ **Helpers/**               # Helper and utility classes  
+├─ **Health/**                # Custom health checks for database and email services  
+├─ **Templates/**             # Email or file templates used in notifications  
+├─ **Program.cs**             # Main entry point for the application  
+└─ **DependancyInjection.cs** # Centralized Dependency Injection and service configuration
+
 
 ---
 ## Database Schema
